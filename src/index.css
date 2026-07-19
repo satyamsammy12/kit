@@ -1,0 +1,14 @@
+@import "tailwindcss";
+:root {
+  scroll-behavior: smooth;
+}
+
+.brand__icon {
+  background: repeating-radial-gradient(
+    circle,
+    #00c4ff,
+    #00c4ff 2px,
+    #448cf1 2px,
+    #448cf1 8px
+  );
+}
